@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  text-align: center;
+  padding: 30px;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 20px;  
+}
+
+.pet {
+  font-size: 100px;
+  margin: 20px 0;
+  transition: transform 0.3s ease;
+}
+
+.pet.sad {
+  transform: scale(0.9);
+}
+
+.pet.happy {
+  transform: scale(1.1);
+}
+
+.stats {
+  text-align: left;
+}
+
+.bar {
+  width: 100%;
+  background: #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  height: 20px; 
+}
+
+.fill {
+  height: 100%;
+  width: 100%;
+  background: limegreen;
+  transition: width 0.3s;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5848c2;
+}
+
+
+  video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1; /* push video behind content */
+      object-fit: cover; /* crop nicely */
+    }
